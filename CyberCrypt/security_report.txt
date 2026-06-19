@@ -1,0 +1,11 @@
+
+CyberCrypt Security Report
+
+Files Encrypted:
+0
+
+Files Decrypted:
+1
+
+Last Activity:
+Decrypted Screenshot 2026-06-18 030638.png.enc
